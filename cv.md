@@ -1,7 +1,7 @@
 # NANG HLINE YIN KHAO
 
 <img
-  src="{{ 'DSC02586.JPG' | relative_url }}"
+  src="{{ '/DSC02586.JPG' | relative_url }}"
   alt="Profile Photo"
   width="150"
   style="height: 150px; border-radius: 50%; object-fit: cover;"
