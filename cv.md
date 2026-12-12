@@ -1,6 +1,10 @@
+---
+layout: default
+---
+
 <div align="center">
   <img
-    src="{{ 'DSC02586.JPG' | relative_url }}"
+    src="/khao/DSC02586.JPG"
     alt="Profile Photo"
     width="150"
     height="150"
