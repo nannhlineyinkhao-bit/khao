@@ -45,8 +45,8 @@ Expected Graduation: 2027
 
 ## VOLUNTEER EXPERIENCE
 
-### Charity Event Volunteer
-**Shan Youth Power**     *Chiang Mai | Nov, 2026*
+### Charity Event Volunteer  
+**Shan Youth Power** | Chiang Mai | November 2026
 
 - Participated in a charity activity focused on recycling used paper into creative materials for children.
 - Helped prepare and fold recycled paper into different shapes for children to color and paint.
