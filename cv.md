@@ -1,10 +1,6 @@
----
-layout: default
----
-
 <div align="center">
   <img
-    src="/khao/DSC02586.JPG"
+    src="DSC02586.JPG"
     alt="Profile Photo"
     width="150"
     height="150"
